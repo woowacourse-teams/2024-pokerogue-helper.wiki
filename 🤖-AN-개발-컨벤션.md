@@ -1,4 +1,6 @@
-https://www.notion.so/21461ac10cdb44dcbc3119b7d85cba11
+# 코딩 컨벤션
+
+[노션 링크](https://quilled-dart-fa7.notion.site/a42368534f284245b44c6f2203858c8e?v=04d32ebdabc94246b6475cd695ebbc2a&pvs=4)를 참고해주세요!
 
 # Branch 전략
 
@@ -134,3 +136,4 @@ data class PocketMon
 // UiModel
 data class PocketMonUiModel
 ```
+
