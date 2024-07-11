@@ -51,7 +51,7 @@ ex)
 
 ### 템플릿
 
-<img width ="400" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/b1766b97-61ca-4d1b-b869-6b9d49ca762b"/> 
+<img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/b1766b97-61ca-4d1b-b869-6b9d49ca762b"/> 
 
 - Assignees : 자기 자신
 - Labels : 작업 유형 (e. `an_feat`)
@@ -69,7 +69,7 @@ ex)
 
 ### 템플릿
 
-<img width ="400" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/85fe4943-16c4-4b72-9cd7-e9a4c36af5a5"/> 
+<img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/85fe4943-16c4-4b72-9cd7-e9a4c36af5a5"/> 
 
 - Reviewers : 안드로이드 팀원 모두 선택
 - Labels : PR, 작업 타입
@@ -94,7 +94,7 @@ ex)
 
 ## Projects
 
-<img width ="400" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/ff56766b-6197-4b94-848f-dce1a0d3d5eb"/> 
+<img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/ff56766b-6197-4b94-848f-dce1a0d3d5eb"/> 
 
 
 ### To do
@@ -116,7 +116,7 @@ ex)
 
 ---
 
-<img width ="400" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/320b6d6c-c365-40e1-9866-6ad393ccb7f1"/> 
+<img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/320b6d6c-c365-40e1-9866-6ad393ccb7f1"/> 
 
 1. **data 패키지**
     - 비즈니스 로직들이 들어간다
