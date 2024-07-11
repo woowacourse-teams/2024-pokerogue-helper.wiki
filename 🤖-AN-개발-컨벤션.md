@@ -118,16 +118,6 @@ ex)
 
 <img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/320b6d6c-c365-40e1-9866-6ad393ccb7f1"/> 
 
-1. **data 패키지**
-    - 비즈니스 로직들이 들어간다
-2. **ui 패키지**
-    - ui 패키지는  **view 단위로 패키지를 한다.**
-    - view 패키지
-        - view 패키지에는 프로젝트 내에서 사용되는 뷰(액티비티나, 프래그먼트, 어댑터, 모델 등), ViewModel, Adapter 등과 같이 해당 뷰와 관련된 클래스들이 들어간다.
-3. **util 패키지**
-    - **관련 패키지와 관련된**  확장함수나, 다양한 util 관련 파일들이 들어간다.
-    
-
 ## 각 Layer Model 네이밍 컨벤션
 
 ```kotlin
