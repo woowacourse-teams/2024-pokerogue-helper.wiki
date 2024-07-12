@@ -1,7 +1,9 @@
 ## ☺️ PokeRogue Helper 서비스란?
 
-`PokéRogue` 게임 유저가 `PokéRogue Helper` 서비스를 통해, 포켓몬 배틀을 온전히 즐길수 있도록 도와주는 서비스    
-            
+`PokéRogue` 게임 유저가 `PokéRogue Helper` 서비스를 통해, 포켓몬 배틀을 온전히 즐길수 있도록 도와주는 서비스        
+<br>
+<img src="https://github.com/user-attachments/assets/1dd61a2f-0e07-4906-b01d-6201506cd41a" width="320" height="151">
+        
 <br>
 <br>
 
