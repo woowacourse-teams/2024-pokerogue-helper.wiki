@@ -69,7 +69,6 @@ PR이 다음 요구 사항을 충족하는지 확인하세요. :
 - [ ] 없음
 
 </code></pre>
-<pre><code></code></pre>
 <h2>2. PR 작성 방식</h2>
 
 🔥 <strong>팀원에게 PR을 작성했음을 알려주세요!</strong></p>
