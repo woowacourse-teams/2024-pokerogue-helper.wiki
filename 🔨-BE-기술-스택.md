@@ -8,7 +8,7 @@
 4. 긴 자바의 support 기간
 ```
 
-### Spring Boot 3 (3.2.4)
+### Spring Boot 3 (3.3.1)
 ```
 1. Spring Boot 2의 지원 종료
 2. RestClient 지원
