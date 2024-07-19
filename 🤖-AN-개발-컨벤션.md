@@ -2,26 +2,24 @@
 
 [노션 링크](https://quilled-dart-fa7.notion.site/a42368534f284245b44c6f2203858c8e?v=04d32ebdabc94246b6475cd695ebbc2a&pvs=4)를 참고해주세요!
 
-# Branch 전략
-
-- `an/*` : branch 는 항상 `an` 을 root로 삼는다
-- `an/feat/*` : 기능 브랜치   `an/feat/poket_tip_ui`
-- `an/release/*`  : 릴리즈 브랜치
-- `develop`
-
 # 🔥Branch 전략🔥
 
-- G**it-Flow 브랜치 전략 참고**
+G**it-Flow 브랜치 전략 참고**
+
+- `main` : 제품으로 출시될 수 있는 배포 브랜치
+- `an/*` : branch 는 항상 `an` 을 root로 삼는다
+- `an/develop`: 다음 출시 버전을 개발하는 브랜치
+- `an/feat/*` : 기능 개발하는 브랜치 
+- `release` : 이번 출시 버전을 준비하는 브랜치 (QA, BugFix)
+- `hotfix`: 출시 버전에서 발생한 버그를 수정 하는 브랜치
     
 <img width ="400" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/97c4b93d-aad1-459d-9f48-6a09533d2bb6"/>
     
-
-- `main` / `an/develop` / `an/feat`
-- `main`, `an/develop`, `an/feat/작업명`  (브랜치 삭제, 생성 매번 해줘야함)
+- `an/develop`, `an/feat/작업명`, `hotfix`, `release`  (브랜치 삭제, 생성 매번 해줘야함)
 
 - 브랜치명 예시
     
-`an/feat/이슈내용`
+`an/feat/기능 구현 내용`
 
 ---
 
