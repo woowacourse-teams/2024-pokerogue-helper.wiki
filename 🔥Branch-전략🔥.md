@@ -37,3 +37,7 @@
 <li>변경사항들을 <code>commit</code> 후에  <code>push</code> 한다.</li>
 <li><code>merge</code> 후 머지된 브랜치를 <code>delete</code> 한다.</li>
 </ol>
+
+
+# 브랜치 전략 실습
+
