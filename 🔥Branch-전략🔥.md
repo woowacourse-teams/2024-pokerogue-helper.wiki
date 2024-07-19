@@ -18,24 +18,24 @@ G**it-Flow 브랜치 전략 참고**
 
 # BE 깃 브랜치 컨벤션
 
-1. 작업 브랜치 네이밍 컨벤션
-반드시 be/** 방식으로 사용한다.
+<h2>1. 작업 브랜치 네이밍 컨벤션</h2>
 
-be/{태그}/#{이슈번호}-{CRUD}-{도메인이름}-api
+<p>반드시 <code>be/**</code> 방식으로 사용한다.</p>
+<p><code>be/{태그}/#{이슈번호}-{CRUD}-{도메인이름}-api</code></p>
+<p>ex) <code>be/feat/#123-post-pokemon-api</code> , <code>be/fix/#124-post-pokemon-api</code></p>
+<h2>2. 깃허브 브랜치 전략</h2>
 
-ex) be/feat/#123-post-pokemon-api , be/fix/#124-post-pokemon-api
+> 🔥 <code>main</code> , <code>be-develop</code>, <code>be-feat/<code> 이 존재한다.</p>
+<p><code>be-develop</code> 에서 작업 브랜치를 생성한다.</p>
 
-2. 깃허브 브랜치 전략
-🔥 main , be-develop, be-feat/ 이 존재한다.
+<h2>3.  브랜치 작업 방식</h2>
 
-be-develop 에서 작업 브랜치를 생성한다.
-
-3. 브랜치 작업 방식
-branch 를 생성하여 작업하는 경우 이와 같은 과정을 따른다.
-
-branch 를 생성하기 전 git pull 을 통해 develop을 업데이트 한다.
-브랜치를 네이밍에 맞게 생성한다.
-git fetch 를 통하여 발생하는 conflict 를 확인한다.
-git pull --rebase [원격 저장소] [브랜치] 명령어를 통해 리베이스 하여 해결한다.
-변경사항들을 commit 후에 push 한다.
-merge 후 머지된 브랜치를 delete 한다.
+<p><code>branch</code> 를 생성하여 작업하는 경우 이와 같은 과정을 따른다.</p>
+<ol>
+<li><code>branch</code> 를 생성하기 전 <code>git pull</code> 을 통해 <code>develop</code>을 업데이트 한다.</li>
+<li>브랜치를 네이밍에 맞게 생성한다.</li>
+<li><code>git fetch</code> 를 통하여 발생하는 <code>conflict</code> 를 확인한다.</li>
+<li><code>git pull --rebase [원격 저장소] [브랜치]</code> 명령어를 통해 리베이스 하여 해결한다.</li>
+<li>변경사항들을 <code>commit</code> 후에  <code>push</code> 한다.</li>
+<li><code>merge</code> 후 머지된 브랜치를 <code>delete</code> 한다.</li>
+</ol>
