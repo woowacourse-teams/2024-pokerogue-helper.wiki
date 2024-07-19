@@ -70,7 +70,7 @@ ex) `an/feat/type_ui`
 2. feat 브랜치에 역할을 커밋/푸쉬한다.
 3. hotfix브랜치에서 프로젝트소개 브랜치를 따고, main과 dev브랜치에 머지를 시킨다.
 4. feat브랜치에서 담당코치를 작성하고 dev → relaese → main 순으로 머지한다.
-5. 역할을 dev → release(qa 커밋 하나 남겨놓기) → main순으로 머지한다.
+5. 역할을 dev → release(qa가 있다면 qa를 진행한다) → main순으로 머지한다.
 
 <image width="400" src="https://github.com/user-attachments/assets/31bef5ce-03b9-4904-8d1a-0f274d120a20" />
 
