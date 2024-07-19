@@ -135,7 +135,7 @@ chore | 어디에 넣기도 애매한 잡일 (파일 이동)
 <p>ex) <code>be/feat/#123-post-pokemon-api</code> , <code>be/fix/#124-post-pokemon-api</code></p>
 <h2>2. 깃허브 브랜치 전략</h2>
 
-> 🔥 <code>main</code> , <code>be-develop</code> 이 존재한다.</p>
+> 🔥 <code>main</code> , <code>be-develop</code>, <code>be-feat/<code> 이 존재한다.</p>
 <p><code>be-develop</code> 에서 작업 브랜치를 생성한다.</p>
 
 <h2>3.  브랜치 작업 방식</h2>
