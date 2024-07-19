@@ -6,6 +6,35 @@
 
 ---
 
+# Package Convention
+
+1. **패키지 네임은 무조건 소문자로 작성한다.**
+2. **패키지는 크게 data, presentation, remote, local**
+
+---
+
+<img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/320b6d6c-c365-40e1-9866-6ad393ccb7f1"/> 
+
+## 각 Layer Model 네이밍 컨벤션
+
+```kotlin
+// entity
+data class PocketMonEntity
+
+// dto
+data class PocketMonResponse
+data class PocketMonRequest
+
+// data - model (postfix X)
+data class PocketMon
+
+// UiModel
+data class PocketMonUiModel
+```
+
+---  
+
+
 # Github Commit Convention
 
 ## 공통 타입
@@ -91,30 +120,3 @@ ex)
 ### Done
 
 - 이슈, PR이 닫히면 자동으로 추가된다.
-
-# Package Convention
-
-1. **패키지 네임은 무조건 소문자로 작성한다.**
-2. **패키지는 크게 data, presentation, remote, local**
-
----
-
-<img width ="300" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/320b6d6c-c365-40e1-9866-6ad393ccb7f1"/> 
-
-## 각 Layer Model 네이밍 컨벤션
-
-```kotlin
-// entity
-data class PocketMonEntity
-
-// dto
-data class PocketMonResponse
-data class PocketMonRequest
-
-// data - model (postfix X)
-data class PocketMon
-
-// UiModel
-data class PocketMonUiModel
-```
-
