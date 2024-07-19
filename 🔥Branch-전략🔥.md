@@ -14,6 +14,7 @@
 - `hotfix`, `release`, `main` 은 Android, Backend 가 함께 사용하는 공용 브랜치이다.
 
 # AN 깃 브랜치 컨벤션
+## 1. 작업 브랜치 네이밍 컨벤션
 
 반드시 `an/**` 방식으로 사용한다.
 
@@ -21,20 +22,20 @@
 
 ex) `an/feat/type_ui`
 
-2. 깃허브 브랜치 전략
+## 2. 깃허브 브랜치 전략
 > 🔥 `main` , `an/develop`, `an/feat`, `an/refactor`, `an/release`, `an/hotfix`  이 존재한다.
 
 `an/develop` 에서 작업 브랜치를 생성한다.
 
-3. 브랜치 작업 방식
-branch 를 생성하여 작업하는 경우 이와 같은 과정을 따른다.
+## 3. 브랜치 작업 방식
+`branch` 를 생성하여 작업하는 경우 이와 같은 과정을 따른다.
 
-1. branch 를 생성하기 전 git pull 을 통해 develop을 업데이트 한다.
+1. `branch` 를 생성하기 전 `git pull` 을 통해 `develop`을 업데이트 한다.
 2. 브랜치를 네이밍에 맞게 생성한다.
-3. git fetch 를 통하여 발생하는 conflict 를 확인한다.
-4. git pull --rebase [원격 저장소] [브랜치] 명령어를 통해 리베이스 하여 해결한다.
-5. 변경사항들을 commit 후에 push 한다.
-6. squash merge 후 머지된 브랜치를 delete 한다.
+3. `git fetch` 를 통하여 발생하는 conflict 를 확인한다.
+4. `git pull --rebase [원격 저장소] [브랜치]` 명령어를 통해 리베이스 하여 해결한다.
+5. 변경사항들을 `commit` 후에 `push` 한다.
+6. `squash merge` 후 머지된 브랜치를 `delete` 한다.
 
 
 
