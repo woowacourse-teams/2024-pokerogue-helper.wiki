@@ -1,6 +1,4 @@
-# 🔥Branch 전략🔥
-
-G**it-Flow 브랜치 전략 참고**
+[Git Flow](https://nvie.com/posts/a-successful-git-branching-model/) 브랜치 전략 참고
 
 - `main` : 제품으로 출시될 수 있는 배포 브랜치
 - `be/*` : backend 전용 작업 branch
