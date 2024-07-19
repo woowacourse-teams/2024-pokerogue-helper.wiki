@@ -1,6 +1,8 @@
 # 코딩 컨벤션
 
-[노션 링크](https://quilled-dart-fa7.notion.site/a42368534f284245b44c6f2203858c8e?v=04d32ebdabc94246b6475cd695ebbc2a&pvs=4)를 참고해주세요!
+[kotlin Coding Convention](https://kotlinlang.org/docs/coding-conventions.html) 을 따른다.  
+
+[팀 코딩 컨벤션 노션 링크](https://quilled-dart-fa7.notion.site/a42368534f284245b44c6f2203858c8e?v=04d32ebdabc94246b6475cd695ebbc2a&pvs=4)를 참고해주세요!
 
 ---
 
