@@ -5,8 +5,8 @@
 - `an/*` : android 전용 작업 branch
 - `an/develop`, `be/develop`: 다음 출시 버전을 개발하는 브랜치
 - `an/feat/*`, `be/feat/*` : 기능 개발하는 브랜치  (e. `an/feat/pokedex`)
-- `release` : 이번 출시 버전을 준비하는 브랜치 (QA, BugFix)
-- `hotfix`: 출시 버전에서 발생한 버그를 수정 하는 브랜치
+- `an/release` : 이번 출시 버전을 준비하는 브랜치 (QA, BugFix)
+- `an/hotfix`: 출시 버전에서 발생한 버그를 수정 하는 브랜치
     
 <img width ="400" src= "https://github.com/woowacourse-teams/2024-pokerogue-helper/assets/87055456/97c4b93d-aad1-459d-9f48-6a09533d2bb6"/>
     
