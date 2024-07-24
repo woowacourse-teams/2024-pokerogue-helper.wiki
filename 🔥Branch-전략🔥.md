@@ -13,10 +13,12 @@
 - `*/develop`, `*/feat/작업명`, `hotfix`, `release`  (브랜치 삭제, 생성 매번 해줘야함)
 - `hotfix`, `release`, `main` 은 Android, Backend 가 함께 사용하는 공용 브랜치이다.
 
-# AN 깃 브랜치 컨벤션
+
+
+# 💥 AN 깃 브랜치 컨벤션
 ## 1. 작업 브랜치 네이밍 컨벤션
 
-branch 는 항상 an 을 root로 삼는다. (`an/*`)
+branch 는 항상 an 을 root로 삼는다. 
 
 `an{태그}/화면_작업명`
 
@@ -39,7 +41,7 @@ ex) `an/feat/type_ui`
 
 
 
-# BE 깃 브랜치 컨벤션
+# 💥 BE 깃 브랜치 컨벤션
 
 <h2>1. 작업 브랜치 네이밍 컨벤션</h2>
 
