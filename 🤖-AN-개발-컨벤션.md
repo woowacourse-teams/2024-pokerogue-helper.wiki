@@ -33,6 +33,41 @@ data class PocketMonUiModel
 ```
 
 ---  
+## 각 Layer Model 의 의존성 방향
+
+`UiModel` -> `Data` -> `Dto`으로 단방향으로 한다.
+이러한 의존성 방향은 [구글 권장 아키텍처](https://developer.android.com/topic/architecture?hl=ko#recommended-app-arch)에 가깝다. (클린 아키텍처가 아님)
+```kotlin
+// -------------------------------------
+package ~~~.presentation.model
+
+data class PokemonUiModel(
+    ...
+)
+
+fun Pokemon.toUi(): Pokemon = ...
+
+// -------------------------------------
+package ~~~.data.model
+
+data class Pokemon(
+    ...
+)
+
+fun PokemonResponse.toData(): Pokemon = ...
+
+// -------------------------------------
+package ~~~.dto.respoonse
+
+data class PokemonResponse(
+    ...
+)
+// -------------------------------------
+
+```
+
+
+---  
 
 
 # Github Commit Convention
