@@ -6,7 +6,7 @@
 
 <br>
 
-## 📌 Package
+## 📂  Package
 
 1. 패키지 네임은 반드시 **소문자로 작성**한다.
 2. 패키지는 크게 **data, presentation, remote, local** 로 분리한다.
@@ -24,7 +24,7 @@
 
 <br>
 
-## 📌 Naming
+## 📂 Naming
 
 Resource 파일 및 ID 네이밍은 기본적으로 `[where]_[what]` 을 명시한다.
 
@@ -57,7 +57,7 @@ data class PocketMonUiModel
 
 <br>
  
-## 📌 각 Layer Model 의 의존성 방향
+## 📂 각 Layer Model 의 의존성 방향
 
 `UiModel` -> `Data` -> `Dto`으로 단방향으로 한다.
 이러한 의존성 방향은 [구글 권장 아키텍처](https://developer.android.com/topic/architecture?hl=ko#recommended-app-arch)에 가깝다. (클린 아키텍처가 아님)
