@@ -185,3 +185,10 @@ ex)
 ### Done
 
 - 이슈, PR이 닫히면 자동으로 추가된다.
+
+
+# 🔈 Test
+- 모든 Test는 통과해야 한다.
+- 반드시 ViewModel Test 를 구현해야 한다.
+- 이외의 Repository, Datasource, UI test는 상황에 따라 선택적으로 테스트한다.
+
