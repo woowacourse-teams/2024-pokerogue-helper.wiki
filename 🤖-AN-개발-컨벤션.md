@@ -116,10 +116,10 @@ build : gradle 같은거 관련된거 추가할 때
 
 ## 📌 Issue
 ```kotlin
-[type] 화면이름 / 작업 내용 / type label / assignees
+[vesion/type] 작업 내용
 
 ex)
-[ui] home_규칙 / 규칙 뷰 구현
+[1.0.0/AN-UI] home XML 구현 / 규칙 뷰 구현
 ```
 
 ### 템플릿
@@ -136,10 +136,10 @@ ex)
 ## 📌 PR
 
 ```kotlin
-[vesion-type] 작업 내용
+[vesion/type] 작업 내용
 
 ex)
-[1.0.0-AN/UI] home XML 구현 / 규칙 뷰 구현
+[1.0.0/AN-UI] home XML 구현 / 규칙 뷰 구현
 ```
 
 ### 템플릿
