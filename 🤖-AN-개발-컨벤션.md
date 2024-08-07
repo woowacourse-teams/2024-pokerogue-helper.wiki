@@ -136,10 +136,10 @@ ex)
 ## 📌 PR
 
 ```kotlin
-이슈 번호 / [type] 화면이름 / 작업 내용
+[vesion-type] 작업 내용
 
 ex)
-#11 [ui] home_규칙 / 규칙 뷰 구현
+[1.0.0-AN/UI] home XML 구현 / 규칙 뷰 구현
 ```
 
 ### 템플릿
