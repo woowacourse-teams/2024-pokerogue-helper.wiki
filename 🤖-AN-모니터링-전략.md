@@ -19,6 +19,8 @@
 - `Screen_` : Fragment의 경우, Firebase에서 자동으로 view 데이터를 수집하지 못하기 때문에 코드에서 직접 설정해주어야 한다.
   - Activity 는 Firebase 에서 자동으로 수집하는 데이터 형식에 따른다.
 
+<img width="356" alt="스크린샷 2024-08-07 오후 12 10 32" src="https://github.com/user-attachments/assets/39e0c706-0c74-4d25-8744-455e271ae6d0">
+
 
 <br>
 
