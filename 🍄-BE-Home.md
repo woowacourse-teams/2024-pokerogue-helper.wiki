@@ -1,12 +1,24 @@
 ## Architecture
 
 <div align = "center">
-<img src = "https://github.com/user-attachments/assets/ca4730cc-c261-4f80-a289-bedb269c7dcb" width = 500>
+<img src = "https://github.com/user-attachments/assets/4e697a71-3b11-4bc8-885c-d8e8365948f3" width = 800>
 </div>
 
-- CloudFront, S3
+## Image
+- CloudFront
+- S3
 
 ## CI & CD
 - GithubActions
 - Docker & Docker Compose
+
+## Logging
+- LogBack
+- Logstash
+- ElasticSearch
+- Kibana
+
+## Extra
+- Docker
+- Fail2Ban
 
