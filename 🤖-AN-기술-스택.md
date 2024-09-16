@@ -26,7 +26,7 @@ minSDK : `26`, targetSDK: 34, compileSDK: 34
  
 [Kotlin-Serialization](https://kotlinlang.org/docs/serialization.html): JSON 직렬화할 때 Reflection 을 사용하지 않고, 안전한 타입 컨버팅, Default Parameter을 지원합니다. 
 
-[Glide](https://github.com/bumptech/glide) (미정) : `PokeRogue-Helper` 는 
+[Glide](https://github.com/bumptech/glide) : `PokeRogue-Helper` 는 
 한 번에 대용량의 이미지를 로드할 예정이기에 Glide 를 채택하였습니다. 하지만, 이를 안드로이드에서 공식으로 권장하는 이미지 라이브러리 [Coil](https://coil-kt.github.io/coil/)과 비교하여 벤치마킹 테스트를 해본 후 최종 결정할 것입니다.
 
 [Timber](https://github.com/JakeWharton/timber) : Log를 Debug 상태에서만 출력할 수 있고, 로그 메세지를 커스터마이징할 수 있습니다.
