@@ -1,7 +1,18 @@
-## Architecture
+## Backend Development Cycle
+<div align = "center">
+<img width = 500 src="https://github.com/user-attachments/assets/16f08e98-c46c-456d-ab10-80a17d63d5ff">
+</div>
+- Data Extraction: Pokerogue 오픈소스로부터 데이터를 추출합니다. 이때 오픈소스의 `Vitest`를 사용합니다.
+- Data Validation: 추출한 데이터를 팀원들끼리 검증합니다.
+- Data Process: 데이터를 우리 저장소에 맞게 가공합니다.
+- Test & Application Code: 추출한 데이터들을 우리 어플리케이션의 새 기능에 적용합니다.
+- Review: 상호리뷰를 거쳐 배포됩니다.
+
+## Architecture V3
+- 왼쪽은 운영 환경, 오른쪽은 개발 환경
 
 <div align = "center">
-<img src = "https://github.com/user-attachments/assets/4e697a71-3b11-4bc8-885c-d8e8365948f3" width = 800>
+<img src = "https://github.com/user-attachments/assets/4480a802-91a7-443f-ad76-fed2f0f020c9" width = 800>
 </div>
 
 ## Image
@@ -14,9 +25,8 @@
 
 ## Logging
 - LogBack
-- Logstash
-- ElasticSearch
-- Kibana
+- OpenSearch
+- OpenSearch Dashboard
 
 ## Extra
 - Docker
