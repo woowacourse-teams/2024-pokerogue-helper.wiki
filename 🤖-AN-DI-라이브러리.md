@@ -1,6 +1,6 @@
 [Hilt와 Koin](https://github.com/murjune/android-di/pulls)
 
-# 최종 정리
+# 최종 정리 : Koin
 
 - 스코프 관리가 복잡하지 않음
 - 빌드 속도
