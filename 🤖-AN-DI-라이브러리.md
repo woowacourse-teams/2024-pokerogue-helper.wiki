@@ -18,110 +18,49 @@
 
 
 ## 심지
-코인
-PROS
-작은 프로젝트에서 가장 흔히 쓰는 기능들은 직관적이다.
-싱글톤으로 사용하는 것들을 단순히 아래처럼만 만들면 되서 편하네요.
+응애
 
-val databaseModule = module {
-    single(createdAtStart = true) {
-        Room.databaseBuilder(
-            get(),
-            ShoppingDatabase::class.java, ShoppingDatabase.NAME
-        ).build()
-    }
-    single { get<ShoppingDatabase>().cartProductDao() }
-}
-그리고 뷰모델 스코프에만 존재하는 것도 사실 아래처럼만 해주면 되는 게 아닐까 생각이 들었습니다.
 
-factory<ProductRepository> { InMemoryProductRepository() }
-그래서 코인을 처음 써보는 건데 러닝 커브가 낮았던 것 같아요.
+## 심지
+### 코인
+#### PROS
+* 작은 프로젝트에서 가장 흔히 쓰는 기능들은 직관적이다.
+싱글톤으로 사용하는 것들 편하네요.
+* 빌드 속도가 빠르다! 굉장히 작은 프로젝트여서 빌드 속도가 많이 차이난다..
+* 로그 확인이 편하다.
 
-빌드 속도가 빠르다!
-굉장히 작은 프로젝트여서 빌드 속도가 많이 차이나지 않을 거라고 생각했었는데 그렇지 않더라구요!
-꽤 많이 차이납니다..
 
-로그 확인이 편하다.
-        startKoin {
-            // ...
-            androidLogger(level = Level.DEBUG)
-        }
-이걸로 로그 확인이 편했습니다.
-image
-
-멀티 모듈을 사용할 때 모든 모듈에 코인(DI 프레임워크 관련) 의존성을 가지지 않아도 된다.
-데이터 모듈(repository 나 dataSource 가 있는 모듈)에서는 koin 의존성이 필요가 없네요.
-반면에 힐트에서는 @Inject constructor 해줘야 하는 게 기분이 안 좋더라고요 ㅎ
-
-CONS
-런타임에 DI 되어서 불안하다.
-그래서 테스트 코드 필요할 듯...
+#### CONS
+* 런타임에 DI 되어서 불안하다. 그래서 테스트 코드 필요할 듯...
 어쩌면..? 테스트 코드가 강제되어서 장점이 될 수도 있겠네요..?
+* 조금 복잡한 기능을 쓰면 오히려 더 어렵다.
+액티비티 스코프에, 뷰모델 스코프에 존재하는 컴포넌트를 사용하려면 귀찮더라구요.. 상속 써야함.
 
-조금 복잡한 기능을 쓰면 오히려 더 어렵다.
-액티비티 스코프에, 뷰모델 스코프에 존재하는 컴포넌트를 사용하려면 귀찮더라구요..
+* 생각보다 한국 코인 관련 레퍼런스가 없다. 코인 뷰모델스코프 라고 검색하면 코루틴 스코프 관련 글만 나온다.
 
-아래 예시는 카트 액티비티가 카트/투데이 프레그먼트를 호스팅하고 있을 때, 두 프래그먼트에서 액티비티 스코프에 존재하는 같은 dateFormatter 를 사용하도록 한 겁니다.
 
-class CartFragment : ScopeFragment() {
-    private val dateFormatter: DateFormatter by inject { parametersOf(requireContext()) }
-}
-
-class TodayFragment : ScopeFragment() {
-    private val dateFormatter: DateFormatter by inject { parametersOf(requireContext()) }
-}
-
-class CartActivity : RetainedScopeActivity() {...}
-
-val dateFormatterModule = module {
-    scope<CartActivity> {
-        scoped<DateFormatter> { (activityContext: Context) -> KoreanLocaleDateFormatter(activityContext) }
-    }
-}
-여기서 많이 헤맸습니다. 😢
-
-생각보다 코인 관련 자료가 없는 듯?
-별로 안 보이더라구요?
-그래서 공식 문서랑 코인 공식 깃허브 example 참고했습니다.
-
-힐트
-PROS
-약간 복잡한 스코프 컴포넌트를 사용할 때 오히려 편하다.
-뷰모델 스코프로 컴포넌트를 만들어야 한다? @ViewModelScoped
-액티비티 스코프로 컴포넌트를 만들어야 한다? '@ActivityScoped`
-
-@Binds
-    @ViewModelScoped
-    abstract fun productRepository(
-        productRepository: InMemoryProductRepository
-    ): ProductRepository
-
-@Binds
-    @ActivityScoped
-    abstract fun dateFormatter(
-        dateFormatter: KoreanLocaleDateFormatter
-    ): DateFormatter
-조금만 공부하면 오히려 쉬워요 ^^
+### 힐트
+#### PROS
+* 약간 복잡한 스코프 컴포넌트를 사용할 때 오히려 편하다.
+* 뷰모델 스코프 컴포넌트 -> @ViewModelScoped
+* 액티비티 스코프 컴포넌트 -> '@ActivityScoped`
+조금만 공부하면 오히려 쉬워요
 
 안정성
-의존성 그래프가 이상하게 설정되면 컴파일(빌드) 타임에 터져서 안심이 됩니다.
+* 의존성 그래프가 이상하게 설정되면 컴파일(빌드) 타임에 터져서 안심이 됩니다.
 
 래퍼런스 많음
-CONS
-러닝 커브
-이전에 사용해봤는데도 꽤 어려웠습니다.
 
-디버깅 어려움..
+#### CONS
+* 러닝 커브: 이전에 사용해봤는데도 꽤 어려웠습니다.
+* 디버깅 어려움..
 다른 문제로 터지는데, 같은 빌드 에러 메시지가 나와서 좀 힘들었어요..
-근데 제가 처음 사용했을 때보다는 더 좋아진 것 같더라구요?
+근데 제가 처음 사용했을 때보다는 더 좋아진 듯?
 
-빌드 시간 (코인에서 설명한 것과 같음)
-멀티 모듈 사용할 때 모든 모듈에 힐트 의존성이 필요하다.
-저희 프로젝트에서는 복잡한 스코프 컴포넌트가 필요 없습니다.
-그리고 힐트 빌드 시간이 너무 답답해요.
+* 빌드 시간 (코인에서 설명한 것과 같음)
+
 
 그래서 저는 코인을 사용하는 게 좋을 것 같다는 생각이 듭니다.
-
 ### 꼬상
 
 Hilt
