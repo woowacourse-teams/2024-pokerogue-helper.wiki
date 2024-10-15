@@ -1,5 +1,6 @@
 
-<img width = "600" src="https://github.com/user-attachments/assets/25fbce54-104e-457e-ad26-c5fe27ee06aa"/>
+
+<img width = "600" src="https://github.com/user-attachments/assets/35a0217e-96f6-4500-8dbf-077efa8b8554"/>
 
 
 `:app` : Android View 와 UI 로직 정의
