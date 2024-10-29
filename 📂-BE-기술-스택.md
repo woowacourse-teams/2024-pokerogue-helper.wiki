@@ -29,10 +29,9 @@
 - 개발자 생산성 향상
 ```
 
-### Hibernate JPA
+### Spring Data MongoDB
 ```
-- 다른 구현체들과의 정보량 차이
-- DB 벤더사에 의존적이지 않다.
+- MongoDB를 사용하면서 Spring Data의 인터페이스를 사용할 수 있음
 ```
 
 ### Validation
