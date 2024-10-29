@@ -9,11 +9,12 @@
 - `Test & Application Code`: 추출한 데이터들을 우리 어플리케이션의 새 기능에 적용합니다.
 - `Review`: 상호리뷰를 거쳐 배포됩니다.
 
-## Architecture V3
+## Architecture V4
 - 왼쪽은 운영 환경, 오른쪽은 개발 환경
 
 <div align = "center">
-<img src = "https://github.com/user-attachments/assets/4480a802-91a7-443f-ad76-fed2f0f020c9" width = 800>
+<img src = "https://github.com/user-attachments/assets/f37cd10b-e85c-4751-955e-d90d4cb129b1" width = 800>
+
 </div>
 
 ## Image
