@@ -9,6 +9,10 @@
 - `Test & Application Code`: 추출한 데이터들을 우리 어플리케이션의 새 기능에 적용합니다.
 - `Review`: 상호리뷰를 거쳐 배포됩니다.
 
+## 모델 설계도
+![pkerogue-helper-model drawio](https://github.com/user-attachments/assets/73cdb9f1-cb93-45a4-89cc-83e257b53c3a)
+
+
 ## Architecture V4
 - 왼쪽은 운영 환경, 오른쪽은 개발 환경
 
