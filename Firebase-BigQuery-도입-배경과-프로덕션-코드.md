@@ -1,4 +1,4 @@
-# Firebase BigQuery 도입 배경
+# 도입 배경
 
 ![image](https://github.com/user-attachments/assets/620a7769-69f6-41c9-a7a1-37ba10e28c5b)
 ![image](https://github.com/user-attachments/assets/5a25ebcb-a1d2-4767-bdcd-f4c6ea29b84f)
