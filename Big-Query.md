@@ -1,4 +1,14 @@
-홈에서 어떤 기능으로 가장 많이 이동하는지
+# Firebase BigQuery 도입 배경
+
+![image](https://github.com/user-attachments/assets/620a7769-69f6-41c9-a7a1-37ba10e28c5b)
+![image](https://github.com/user-attachments/assets/5a25ebcb-a1d2-4767-bdcd-f4c6ea29b84f)
+![image](https://github.com/user-attachments/assets/3ab60ef1-61df-42f3-b562-998bddad9f44)
+![image](https://github.com/user-attachments/assets/f1fda000-1cd0-4596-9daf-1d104d7a0460)
+![image](https://github.com/user-attachments/assets/fe66f6e9-d711-4e7b-a927-578a8f2b45ae)
+![image](https://github.com/user-attachments/assets/9a4f424d-d280-4413-9408-7e62198cba9f)
+
+## 우리 프로젝트에 직접 적용한 Code sample
+### 홈에서 어떤 기능으로 가장 많이 이동하는지
 ```SQL
 SELECT
 (
@@ -22,7 +32,7 @@ total_count DESC;
 
 ```
 
-포켓몬 디테일  가장 많이 호출된 포켓몬들 집계 from 심지
+### 포켓몬 디테일  가장 많이 호출된 포켓몬들 집계 from 심지
 ```SQL
 SELECT
   (
@@ -57,7 +67,7 @@ ORDER BY
   total_count DESC;
 ```
 
-포켓몬 스킬 화면에 들어갔을 때와 아무 반응 없는 스킬을 선택하는 횟수 비율 계산
+### 포켓몬 스킬 화면에 들어갔을 때와 아무 반응 없는 스킬을 선택하는 횟수 비율 계산
 ```SQL
 -- SELECT 
 --   *
@@ -173,7 +183,7 @@ FROM
 
 ```
 
-같은 유저가 10초 이내에 같은 포켓몬에 대해 포켓몬 상세 조회와 포켓몬 배틀 스킬 선택 이벤트를 발생시킨 경우
+### 같은 유저가 10초 이내에 같은 포켓몬에 대해 포켓몬 상세 조회와 포켓몬 배틀 스킬 선택 이벤트를 발생시킨 경우
 
 ```SQL
 -- SELECT * FROM `debug-pokeroguehelper.analytics_452851278.events_intraday_20240926`
