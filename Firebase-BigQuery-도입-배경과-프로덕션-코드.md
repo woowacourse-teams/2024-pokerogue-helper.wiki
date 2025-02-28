@@ -4,7 +4,7 @@
   - [해당 피드백들을 정말로 반영해야 할까](#해당-피드백들을-정말로-반영해야-할까)
 - [기존 사용하던 분석 툴: Firebase Analytics](#기존-사용하던-분석-툴-firebase-analytics)
   - [주요 기능](#주요-기능)
-- [Firebase Analytics의 한계](#firebase-analytics의-한계)
+- [한계: Firebase Analytics의 한계](#한계-firebase-analytics의-한계)
 - [새로운 분석 툴 도입: Firebase BigQuery](#새로운-분석-툴-도입-firebase-bigquery)
   - [왜 굳이 Firebase BigQuery이어야 하는가](#왜-굳이-firebase-bigquery이어야-하는가)
 - [정량 분석을 통한 기능 개선 사례](#정량-분석을-통한-기능-개선-사례)
@@ -51,7 +51,7 @@ Firebase Analytics는 Google이 제공하는 모바일 및 웹 애플리케이�
 * 실시간 데이터: 특정 지표(활성 사용자, 전환율 등)를 Firebase 대시보드에서 바로 확인 가능
 * Firebase Crashlytics 연동: 광고 최적화 및 앱 충돌 데이터 분석
 
-# Firebase Analytics 의 한계
+# 한계: Firebase Analytics 의 한계
 
 우리가 부딪힌 구체적인 문제:
 * 포켓몬 상세 데이터를 클라이언트에서 캐싱한다면 어떻게 로그를 쌓을 것인가?
