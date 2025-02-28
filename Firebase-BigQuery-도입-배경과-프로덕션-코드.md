@@ -77,6 +77,9 @@ Firebase Analytics는 Google이 제공하는 모바일 및 웹 애플리케이�
 Firebase BigQuery는 Firebase에서 수집한 데이터를 Google BigQuery에 연동하여 저장하고, SQL을 이용해 대규모 데이터 분석을 수행할 수 있도록 지원하는 서비스입니다.  
 Firebase BigQuery 는 아래와 같은 특징이 있습니다.
 
+<img width="892" alt="image" src="https://github.com/user-attachments/assets/37af0c3b-7cab-4673-aa2d-ff39775dbc94" />
+
+
 1. 원시 데이터 저장
   * Firebase Analytics는 데이터를 집계(Aggregation)된 형태로 보여주지만, BigQuery를 사용하면 원시 데이터(Raw Data) 에 접근할 수 있음
   * 개별 사용자의 세션, 이벤트 발생 시점, 사용자 속성 등을 분석 가능
