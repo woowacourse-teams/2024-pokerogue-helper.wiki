@@ -33,7 +33,7 @@ Firebase Analytics는 Google이 제공하는 모바일 및 웹 애플리케이�
 * 실시간 데이터: 특정 지표(활성 사용자, 전환율 등)를 Firebase 대시보드에서 바로 확인 가능
 * Firebase Crashlytics 연동: 광고 최적화 및 앱 충돌 데이터 분석
 
-## Firebase Analytics 의 한계
+# Firebase Analytics 의 한계
 
 우리가 부딪힌 구체적인 문제:
 * 포켓몬 상세 데이터를 클라이언트에서 캐싱한다면 어떻게 로그를 쌓을 것인가?
@@ -53,7 +53,7 @@ Firebase Analytics는 Google이 제공하는 모바일 및 웹 애플리케이�
 
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/2d44f87e-10b8-44b6-8674-234b017b0522" />
 
-## 새로운 분석 툴 도입: Firebase BigQuery
+# 새로운 분석 툴 도입: Firebase BigQuery
 
 우리는 이러한 문제를 해결하기 위해서 Firebase BigQuery 를 도입하도록 결정했습니다.  
 Firebase BigQuery는 Firebase에서 수집한 데이터를 Google BigQuery에 연동하여 저장하고, SQL을 이용해 대규모 데이터 분석을 수행할 수 있도록 지원하는 서비스입니다.  
@@ -77,7 +77,7 @@ Firebase BigQuery 이외에도 Google Cloud Bigtable, Apache Druid, Redash 등�
 이 상태에서 Firebase BigQuery 를 도입하는 것이 다른 사용자 분석 툴을 도입하는 것보다 훨씬 리소스가 적게 드는 일이었습니다.
 하지만 Firebase BigQuery 는 유료 서비스입니다. 그럼에도 불구하고 현재 유저 규모에서 부과되는 요금이 굉장히 적을 것으로 예상해 이 기술을 도입하도록 결정했습니다.
 
-## 정량 분석을 통한 기능 개선 사례
+# 정량 분석을 통한 기능 개선 사례
 
 1. 포켓몬 상세 -> 배틀 도우미 시나리오 추가:
   * 포켓몬 상세 화면에서 배틀 도우미 화면으로 바로 이동하고 싶다는 시나리오로 SQL 문을 작성하여 정량적인 분석 수행.
@@ -102,7 +102,7 @@ Firebase BigQuery 이외에도 Google Cloud Bigtable, Apache Druid, Redash 등�
 ![image](https://github.com/user-attachments/assets/fe66f6e9-d711-4e7b-a927-578a8f2b45ae)
 ![image](https://github.com/user-attachments/assets/9a4f424d-d280-4413-9408-7e62198cba9f)
 
-## 우리 프로젝트에 직접 적용한 Code sample
+# 우리 프로젝트에 직접 적용한 Code sample
 ### 홈에서 어떤 기능으로 가장 많이 이동하는지
 ```SQL
 SELECT
