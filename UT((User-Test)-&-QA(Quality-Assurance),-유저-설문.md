@@ -3,6 +3,9 @@
 
 ### 2024.08.06 (TUE) QA
 
+<img width="1025" alt="image" src="https://github.com/user-attachments/assets/4bca850f-defa-4052-a483-0c4dbb195891" />
+
+
 * **크리티컬 에러**  
   - [x] 네트워크 연결이 끊긴 상태에서 앱이 터짐  
 
@@ -19,6 +22,8 @@
   - [ ] “내 포켓몬” 등록 후 상대 포켓몬을 선택 → 상성이 좋은 포켓몬 및 기술을 추천하는 기능  (보류)
   - [x] 특성 상세 화면 로딩 UI 필요 (Shimmer 등)  
   - [x] “포켓몬 목록의 타입 UI”가 “특성 상세의 타입 UI”보다 더 나아 보인다는 의견
+
+
 
 ---
 
@@ -52,6 +57,9 @@
 ---
 
 ### 오둥이 QA
+
+<img width="1133" alt="image" src="https://github.com/user-attachments/assets/15099a16-8b43-4c20-a264-a0cc5fd1064f" />
+
 
 * **도감**  
   - [x] 알기술(특히 4번째 알기술) 정보가 없어서 아쉬움  
@@ -94,6 +102,9 @@
 ---
 
 ### 2024.08.08 (THU) QA & UT
+
+<img width="1202" alt="image" src="https://github.com/user-attachments/assets/1aa22b95-1145-4166-9da8-58b886b6140c" />
+
 
 #### 하디 UT (고인물 시각)
 * **특성**  
