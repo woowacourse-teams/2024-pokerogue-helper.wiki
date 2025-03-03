@@ -1,6 +1,4 @@
-# 🤖 PokeRogue-Helper 기술 스택 문서
-
-## 🏗 Android SDK & 빌드 환경
+# 🏗 Android SDK & 빌드 환경
 
 <details> <summary> minSdk 26 </summary>
 
@@ -59,7 +57,7 @@
 
 ---
 
-## 📝 Language & 아키텍처
+# 📝 Language & 아키텍처
 
 <details> <summary> Kotlin </summary>
 
@@ -98,9 +96,9 @@
 
 ---
 
-## 📚 주요 라이브러리
+# 📚 주요 라이브러리
 
-### ✅ DI (의존성 주입)
+## ✅ DI (의존성 주입)
 
 <details> <summary> Koin </summary>
 
@@ -108,7 +106,7 @@
 
 </details>
 
-### ✅ Jetpack 라이브러리
+## ✅ Jetpack 라이브러리
 
 <details> <summary> Lifecycle </summary>
 
@@ -132,22 +130,22 @@
 
 </details>
 
-### ✅ 네트워크
+## ✅ 네트워크
 
 - **Retrofit** (`libs.plugins.retrofit`)
 - **OkHttp** (인터셉터 지원)
 
-### ✅ JSON 직렬화
+## ✅ JSON 직렬화
 
 <details> <summary> Kotlin Serialization </summary>
 
 </details>
 
-### ✅ 이미지 로딩
+## ✅ 이미지 로딩
 
 - **Glide** (벤치마킹 후 Coil 전환 가능성 있음)
 
-### ✅ 로깅
+## ✅ 로깅
 
 <details> <summary> Timber </summary>
 
@@ -155,7 +153,7 @@
 
 ---
 
-## 🚀 비동기 처리
+# 🚀 비동기 처리
 
 <details> <summary> Kotlin Coroutines </summary>
 
@@ -176,11 +174,11 @@
 
 ---
 
-## 🎯 멀티 모듈 아키텍처
+# 🎯 멀티 모듈 아키텍처
 
 <details> <summary> 모듈 구성 </summary>
 
-### 🏗 **모듈 구조**
+## 🏗 **모듈 구조**
 - **`app`**: Main Application (UI 및 앱 진입점)
 - **`data`**: Data Layer (Repository 패턴, 데이터 관리)
 - **`local`**: Room 및 DataStore 기반 로컬 데이터 관리
@@ -189,36 +187,36 @@
 - **`stringmatcher`**: 문자열 매칭 관련 기능 모듈
 - **`testing`**: 단위 테스트 및 UI 테스트 관련 유틸리티 제공
 
-### 📌 **모듈별 역할**
-#### 1️⃣ **App 모듈 (`app`)**
+## 📌 **모듈별 역할**
+### 1️⃣ **App 모듈 (`app`)**
 - 프로젝트의 **Main Application** 모듈.
 - **UI 및 주요 기능을 포함**.
 - `data`, `local`, `remote`, `analytics`, `stringmatcher` 모듈을 의존성으로 포함.
 
-#### 2️⃣ **Data 모듈 (`data`)**
+### 2️⃣ **Data 모듈 (`data`)**
 - **Repository 패턴**을 적용하여 데이터를 관리.
 - `local` 및 `remote` 모듈을 활용하여 데이터 소스를 추상화.
 - `stringmatcher`, `analytics` 등의 모듈을 활용 가능.
 
-#### 3️⃣ **Local 모듈 (`local`)**
+### 3️⃣ **Local 모듈 (`local`)**
 - **Room을 통한 데이터 저장소 관리**.
 - **DataStore (SharedPreferences 대체)**를 사용하여 Key-Value 형태의 데이터 관리.
 - `data` 모듈에 의해 의존됨.
 
-#### 4️⃣ **Remote 모듈 (`remote`)**
+### 4️⃣ **Remote 모듈 (`remote`)**
 - **Retrofit 기반의 API 통신 담당**.
 - **OkHttp를 활용한 네트워크 인터셉터 설정**.
 - `data` 모듈에 의해 의존됨.
 
-#### 5️⃣ **Analytics 모듈 (`analytics`)**
+### 5️⃣ **Analytics 모듈 (`analytics`)**
 - **Firebase Analytics & Crashlytics** 등의 로그 및 분석 담당.
 - `app` 및 `data` 모듈에서 의존.
 
-#### 6️⃣ **StringMatcher 모듈 (`stringmatcher`)**
+### 6️⃣ **StringMatcher 모듈 (`stringmatcher`)**
 - 문자열 매칭 및 관련 알고리즘 기능을 모듈화.
 - `app` 및 `data` 모듈에서 사용.
 
-#### 7️⃣ **Testing 모듈 (`testing`)**
+### 7️⃣ **Testing 모듈 (`testing`)**
 - **공통적인 테스트 유틸리티 및 Mock 데이터 제공**.
 - `JUnit5`, `Mockk`, `Espresso` 등 포함.
 - `app`, `data`, `analytics` 모듈에서 의존.
@@ -227,7 +225,7 @@
 
 ---
 
-## 🚀 Firebase 및 Google Play 서비스
+# 🚀 Firebase 및 Google Play 서비스
 
 - **Firebase Analytics**: 사용자 이벤트 및 앱 사용 데이터를 분석하여 비즈니스 의사결정 최적화.
 - **Firebase Crashlytics**: 앱 충돌 보고 및 크래시 원인 분석을 통해 안정성 개선.
