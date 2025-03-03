@@ -69,6 +69,24 @@
 
 </details>
 
+<details> <summary> UI: Android View System </summary>
+
+- **Jetpack Compose가 아닌 기존 Android View System(XML + ViewBinding) 사용**.
+
+1. **팀원들의 Jetpack Compose 경험 부족**
+    - 프로젝트의 생산성을 유지하기 위해 **모든 팀원이 익숙한 View System을 선택**.
+    - Jetpack Compose를 도입하면 학습 비용이 높아지고, **초반 개발 속도가 크게 저하될 가능성이 있음**.
+
+2. **안정성과 성숙한 생태계**
+    - 기존 View System은 **오랜 기간 안정적으로 사용된 검증된 UI 프레임워크**.
+    - Compose는 상대적으로 최신 기술로, **일부 Jetpack 라이브러리와의 호환성 이슈가 여전히 존재**.
+
+현재 프로젝트에서는 **팀원의 기술 스택, 안정성, 생태계** 등을 고려하여 View System을 선택**하였으며,  
+추후 Jetpack Compose 학습 후 점진적 도입을 검토할 예정.
+
+</details>
+
+
 <details> <summary> MVVM (Model-View-ViewModel) </summary>
 
 ![img.png](img.png)
@@ -162,10 +180,48 @@
 
 <details> <summary> 모듈 구성 </summary>
 
-- **`app`**: Main Application
-- **`core`**: 공통 유틸리티 및 데이터 관리 (Room, Network)
-- **`feature-pokedex`**: 포켓몬 데이터 관련 UI & 비즈니스 로직
-- **`feature-battle`**: 배틀 로직 모듈화
+### 🏗 **모듈 구조**
+- **`app`**: Main Application (UI 및 앱 진입점)
+- **`data`**: Data Layer (Repository 패턴, 데이터 관리)
+- **`local`**: Room 및 DataStore 기반 로컬 데이터 관리
+- **`remote`**: Retrofit 기반 네트워크 데이터 관리
+- **`analytics`**: Firebase Analytics 및 Crashlytics 처리
+- **`stringmatcher`**: 문자열 매칭 관련 기능 모듈
+- **`testing`**: 단위 테스트 및 UI 테스트 관련 유틸리티 제공
+
+### 📌 **모듈별 역할**
+#### 1️⃣ **App 모듈 (`app`)**
+- 프로젝트의 **Main Application** 모듈.
+- **UI 및 주요 기능을 포함**.
+- `data`, `local`, `remote`, `analytics`, `stringmatcher` 모듈을 의존성으로 포함.
+
+#### 2️⃣ **Data 모듈 (`data`)**
+- **Repository 패턴**을 적용하여 데이터를 관리.
+- `local` 및 `remote` 모듈을 활용하여 데이터 소스를 추상화.
+- `stringmatcher`, `analytics` 등의 모듈을 활용 가능.
+
+#### 3️⃣ **Local 모듈 (`local`)**
+- **Room을 통한 데이터 저장소 관리**.
+- **DataStore (SharedPreferences 대체)**를 사용하여 Key-Value 형태의 데이터 관리.
+- `data` 모듈에 의해 의존됨.
+
+#### 4️⃣ **Remote 모듈 (`remote`)**
+- **Retrofit 기반의 API 통신 담당**.
+- **OkHttp를 활용한 네트워크 인터셉터 설정**.
+- `data` 모듈에 의해 의존됨.
+
+#### 5️⃣ **Analytics 모듈 (`analytics`)**
+- **Firebase Analytics & Crashlytics** 등의 로그 및 분석 담당.
+- `app` 및 `data` 모듈에서 의존.
+
+#### 6️⃣ **StringMatcher 모듈 (`stringmatcher`)**
+- 문자열 매칭 및 관련 알고리즘 기능을 모듈화.
+- `app` 및 `data` 모듈에서 사용.
+
+#### 7️⃣ **Testing 모듈 (`testing`)**
+- **공통적인 테스트 유틸리티 및 Mock 데이터 제공**.
+- `JUnit5`, `Mockk`, `Espresso` 등 포함.
+- `app`, `data`, `analytics` 모듈에서 의존.
 
 </details>
 
